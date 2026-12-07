@@ -16,8 +16,11 @@ To install `adbt`, grab a pre-built binary for your operating system or compile 
 brew install --cask SakshhamTheCoder/tap/adbt
 # or
 brew tap SakshhamTheCoder/tap
+brew trust --cask SakshhamTheCoder/tap/adbt
 brew install --cask adbt
 ```
+
+Installing by the fully qualified name trusts only the named cask. For short-name installation, explicitly trust the cask as shown above. See [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust).
 
 ## Windows (Scoop)
 
