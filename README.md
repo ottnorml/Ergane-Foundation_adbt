@@ -73,8 +73,12 @@ For detailed guides, shortcuts, and troubleshooting, visit the [adbt Documentati
 ```bash
 brew install --cask SakshhamTheCoder/tap/adbt
 # or
-brew tap SakshhamTheCoder/tap && brew install --cask adbt
+brew tap SakshhamTheCoder/tap
+brew trust --cask SakshhamTheCoder/tap/adbt
+brew install --cask adbt
 ```
+
+Installing by the fully qualified name trusts only the named cask. For short-name installation, use the explicit trust command above. See [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust).
 
 ### Scoop (Windows)
 ```bash
